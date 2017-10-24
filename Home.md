@@ -4,3 +4,5 @@ Winston client is a java package designed to retrieve data from a [Winston Wave 
 
 For more details, choose how you will use the client.
   * [[command line|commandLine]]
+  * [[Java|java]]
+  * [[Matlab|matlab]]
