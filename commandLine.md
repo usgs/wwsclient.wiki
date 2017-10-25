@@ -2,7 +2,7 @@
 
 The Winston client can be used at the command line to retrieve data and station information from a remote Winston. Features of the client include:
   * [[Retrieve samples and write to a SAC file|sac]]
-  * [[Retrieve Samples and write to a text file|[txt]]
+  * [[Retrieve Samples and write to a text file|txt]]
   * [[Retrieve RSAM values|rsam]]
   * [[Produce a helicorder image|heli]]
   * [[Send arbitary commands to Wisnton|command]]
