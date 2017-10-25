@@ -14,5 +14,5 @@ dumping samples as text
 82
 82
 81
-avo-130-118-183-190:target tparker$ 
+$ 
 ```
