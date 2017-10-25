@@ -5,7 +5,7 @@ The Winston client can be used at the command line to retrieve data and station 
   * [[Retrieve Samples and write to a text file|txt]]
   * [[Retrieve RSAM values|rsam]]
   * [[Produce a helicorder image|heli]]
-  * [[Send arbitary commands to Wisnton|command]]
+  * [[Send arbitary commands to Winston|command]]
 
 ```
 $ java -jar wwsclient-1.3.1.jar --help
